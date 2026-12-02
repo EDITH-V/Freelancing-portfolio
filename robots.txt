@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edith-v.github.io/Freelancing-portfolio/sitemap.xml
